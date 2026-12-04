@@ -84,6 +84,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 ### Half wave rectifier without filter – waveform
 
 <img width="1070" height="618" alt="image" src="https://github.com/user-attachments/assets/055d9ceb-d684-4298-ac98-2c554e7026c1" />
+
 <img width="1072" height="620" alt="image" src="https://github.com/user-attachments/assets/174a7b8e-949b-40f0-9822-14437e7a32f0" />
 
 
@@ -92,6 +93,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 ### Half wave rectifier with filter – waveform
 
 <img width="1056" height="612" alt="image" src="https://github.com/user-attachments/assets/a8347604-6827-4357-990e-d9317de76bf5" />
+
 <img width="1056" height="626" alt="image" src="https://github.com/user-attachments/assets/54449265-1d72-4051-86d0-d617fab2ef86" />
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
@@ -99,7 +101,9 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 ### Full wave bridge rectifier without filter – waveform
 
 <img width="1057" height="620" alt="image" src="https://github.com/user-attachments/assets/0b3976eb-ff81-4bab-bca9-0e1b39acd497" />
+
 <img width="1053" height="615" alt="image" src="https://github.com/user-attachments/assets/bfe84f8c-1702-43c1-8ac3-8833a99cb460" />
+
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-04 at 10 33 00 PM (3)" src="https://github.com/user-attachments/assets/229b6b29-2ba0-4f38-bd1c-9cd2ccda5288" />
 
 
@@ -108,7 +112,9 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 ### Full wave bridge rectifier with filter – waveform
 
 <img width="1060" height="558" alt="image" src="https://github.com/user-attachments/assets/8b470a4d-6d8a-4f60-85af-636806f1e15b" />
+
 <img width="1041" height="606" alt="image" src="https://github.com/user-attachments/assets/0878d244-3db2-4754-a0c9-836cdee8456e" />
+
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-04 at 10 33 00 PM (2)" src="https://github.com/user-attachments/assets/c5500e35-b1e1-43d5-9507-98c1f2c79e54" />
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
@@ -152,6 +158,7 @@ Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load
 ### TABULATION 
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-04 at 10 33 01 PM" src="https://github.com/user-attachments/assets/a62d8e6e-9f0a-4402-8b1f-abe2ad192df7" />
+
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-04 at 10 33 01 PM (1)" src="https://github.com/user-attachments/assets/b32a90af-7ac6-47b7-b8ec-dab8f28d051e" />
 
